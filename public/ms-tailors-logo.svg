@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-labelledby="title desc">
+  <title id="title">MS Tailors logo</title>
+  <desc id="desc">Circular teal monogram with MS letters</desc>
+  <circle cx="150" cy="150" r="132" fill="none" stroke="#35d7b3" stroke-width="15"/>
+  <text x="150" y="190" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="118" font-weight="700" fill="#191713" stroke="#191713" stroke-width="2" letter-spacing="-8">MS</text>
+</svg>
